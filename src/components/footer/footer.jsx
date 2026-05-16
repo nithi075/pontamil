@@ -76,7 +76,7 @@ export default function Footer() {
 
             >
 
-              CLICKS BY KORNIZA
+              MOMENTS PHOTOGRAPHY
 
             </motion.h2>
 
@@ -226,7 +226,7 @@ export default function Footer() {
 
             <motion.a
 
-              href="https://www.instagram.com/clicksbykorniza/"
+              href="https://www.instagram.com/momentsphotography.in/"
 
               target="_blank"
 
@@ -301,7 +301,7 @@ export default function Footer() {
 
             © {currentYear}
             {" "}
-            CLICKS BY KORNIZA.
+          MOMENTS PHOTOGRAPHY.
             ALL RIGHTS RESERVED.
 
           </p>

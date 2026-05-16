@@ -21,11 +21,7 @@ export default function Gallery(){
 
   const items = [
 
-    {
-      title:"Baby Shower",
-      category:"Celebrations",
-      img:wedding2
-    },
+
 
     {
       title:"Wedding Moments",

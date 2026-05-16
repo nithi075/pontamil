@@ -35,7 +35,7 @@ export default function Instagram() {
             <h3>FOLLOW OUR JOURNEY</h3>
             <p>Get inspired and follow us on Instagram</p>
            <a
-  href="https://www.instagram.com/clicksbykorniza/"
+  href="https://www.instagram.com/momentsphotography.in/"
   target="_blank"
   rel="noopener noreferrer"
   className="insta-btn"

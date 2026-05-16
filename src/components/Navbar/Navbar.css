@@ -517,3 +517,27 @@
   }
 
 }
+.logo-title{
+
+  font-family:"Cormorant Garamond",serif;
+
+  font-size:1.7rem;
+
+  font-weight:600;
+
+  letter-spacing:2px;
+
+  color:#F8F8F8;
+
+  text-decoration:none;
+
+  transition:.4s ease;
+
+}
+
+.logo-title:hover{
+
+  color:#D4AF37;
+
+}
+

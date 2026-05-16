@@ -102,10 +102,10 @@ export default function Location() {
 
       >
 
-        Clicks by Korniza
+        Moments Photography
         <br />
 
-        Tamil Nadu
+        Raikal , Jagtial, Karimnagar
         <br />
 
         India

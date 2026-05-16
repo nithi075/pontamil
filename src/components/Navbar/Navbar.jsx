@@ -1,7 +1,6 @@
 import { useState, useEffect } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import "./Navbar.css";
-import logo from "../../assets/logo.png"; // Ensure this path is correct based on your project structure
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -31,15 +30,11 @@ export default function Navbar() {
   return (
     <nav className={`navbar ${scrolled ? "navbar-scroll" : ""}`}>
       <div className="navbar-container">
-        
-        {/* LOGO IMAGE - Updated here */}
+
+        {/* LOGO TITLE */}
         <div className="logo-wrapper">
-          <a href="#hero">
-            <img 
-              src={logo}
-              alt="ClickBy Korniza Logo" 
-              className="logo-img" 
-            />
+          <a href="#hero" className="logo-title">
+            Moments Photography
           </a>
         </div>
 
@@ -53,8 +48,8 @@ export default function Navbar() {
         </div>
 
         {/* HAMBURGER BUTTON */}
-        <div 
-          className={`menu-btn ${menuOpen ? "active" : ""}`} 
+        <div
+          className={`menu-btn ${menuOpen ? "active" : ""}`}
           onClick={() => setMenuOpen(!menuOpen)}
         >
           <div className="btn-line"></div>
@@ -65,7 +60,7 @@ export default function Navbar() {
       {/* MOBILE OVERLAY */}
       <AnimatePresence>
         {menuOpen && (
-          <motion.div 
+          <motion.div
             className="mobile-overlay"
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
@@ -73,18 +68,17 @@ export default function Navbar() {
           >
             <div className="grain-overlay"></div>
 
-            <motion.div 
+            <motion.div
               className="mobile-menu-container"
               initial={{ x: "100%" }}
               animate={{ x: 0 }}
               exit={{ x: "100%" }}
               transition={{ duration: 0.8, ease: [0.19, 1, 0.22, 1] }}
             >
-           
 
               <div className="mobile-menu-list">
                 {navItems.map((item, index) => (
-                  <motion.div 
+                  <motion.div
                     key={index}
                     className="mobile-item-wrapper"
                     initial={{ opacity: 0, x: 30 }}
@@ -98,13 +92,14 @@ export default function Navbar() {
                   </motion.div>
                 ))}
               </div>
-              
+
               <div className="mobile-footer">
                 <div className="mob-socials">
-                   <a href="#">INSTAGRAM</a>
-                   <a href="#">WHATSAPP</a>
+                  <a href="#">INSTAGRAM</a>
+                  <a href="#">WHATSAPP</a>
                 </div>
               </div>
+
             </motion.div>
           </motion.div>
         )}

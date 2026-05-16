@@ -13,21 +13,16 @@ export default function Testimonials() {
     {
       img: client1,
       title: "MODERN WAREHOUSE WEDDING",
-      author: "BY CHOPRA & NAHAR",
+      author: "BY NARENDRA & SANDHYA",
       text: "Our wedding memories were captured so beautifully. Every image feels timeless and emotional."
     },
     {
       img: client2,
       title: "VINTAGE GARDEN CEREMONY",
-      author: "BY KRISHNA KUMAR & MAHALAXMI",
+      author: "BY SANJEEV & ANJALI",
       text: "Truly a wonderful experience. The team was so comfortable to work with and the results are art."
-    },
-    {
-      img: client3,
-      title: "CLASSIC ROYAL RECEPTION",
-      author: "BY HARISH KUMAR & HARSHINI",
-      text: "The aesthetic sense and the way they play with natural light is just incredible. Highly recommended."
     }
+   
   ];
 
   // Auto-slide every 4 seconds
